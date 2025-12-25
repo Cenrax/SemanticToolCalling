@@ -1,0 +1,35 @@
+# Core dependencies
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Redis
+redis
+redis-om
+
+# OpenAI
+openai
+
+# Async support
+httpx
+aiohttp
+
+# Data processing
+numpy
+
+# Utilities
+python-dotenv
+python-json-logger
+tenacity
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+pytest-mock
+
+# Development
+black
+ruff
+mypy

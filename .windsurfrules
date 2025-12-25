@@ -1,0 +1,6 @@
+FOLLOW SOLID, YAGNI, DRY principle for software development.
+
+Do not create unnecessary documents unless required.
+
+To execute any code, go to the venv using the command:
+source venv/bin/activate

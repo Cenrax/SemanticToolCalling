@@ -1,0 +1,150 @@
+{
+  "timestamp": "2025-12-25T08:56:46.030586",
+  "model": "gpt-4.1-mini",
+  "test_queries": [
+    "Deploy my api-service application version 2.0 to production environment",
+    "Send a slack message to #engineering channel about deployment complete",
+    "Clone repository from github, run tests, and build docker image",
+    "Create a backup of the production database with compression enabled",
+    "Create an issue for login bug, assign to user-123, and send email notification"
+  ],
+  "with_semantic": {
+    "results": [
+      {
+        "latency": 3.573469877243042,
+        "input_tokens": 291,
+        "output_tokens": 55,
+        "total_tokens": 346,
+        "cost": 0.00020440000000000004,
+        "tools_sent": 1,
+        "tool_calls": 1,
+        "iterations": 2,
+        "use_semantic": true
+      },
+      {
+        "latency": 3.836091995239258,
+        "input_tokens": 434,
+        "output_tokens": 51,
+        "total_tokens": 485,
+        "cost": 0.0002552,
+        "tools_sent": 3,
+        "tool_calls": 1,
+        "iterations": 2,
+        "use_semantic": true
+      },
+      {
+        "latency": 2.347100019454956,
+        "input_tokens": 183,
+        "output_tokens": 90,
+        "total_tokens": 273,
+        "cost": 0.00021720000000000002,
+        "tools_sent": 3,
+        "tool_calls": 0,
+        "iterations": 1,
+        "use_semantic": true
+      },
+      {
+        "latency": 1.7897000312805176,
+        "input_tokens": 258,
+        "output_tokens": 51,
+        "total_tokens": 309,
+        "cost": 0.00018480000000000002,
+        "tools_sent": 1,
+        "tool_calls": 1,
+        "iterations": 2,
+        "use_semantic": true
+      },
+      {
+        "latency": 4.371502876281738,
+        "input_tokens": 1291,
+        "output_tokens": 185,
+        "total_tokens": 1476,
+        "cost": 0.0008124000000000001,
+        "tools_sent": 5,
+        "tool_calls": 3,
+        "iterations": 3,
+        "use_semantic": true
+      }
+    ],
+    "totals": {
+      "latency": 15.917864799499512,
+      "tokens": 2889,
+      "input_tokens": 2457,
+      "output_tokens": 432,
+      "cost": 0.0016740000000000001,
+      "avg_tools": 2.6
+    }
+  },
+  "without_semantic": {
+    "results": [
+      {
+        "latency": 4.454401969909668,
+        "input_tokens": 6259,
+        "output_tokens": 62,
+        "total_tokens": 6321,
+        "cost": 0.0026028,
+        "tools_sent": 70,
+        "tool_calls": 1,
+        "iterations": 2,
+        "use_semantic": false
+      },
+      {
+        "latency": 3.116158962249756,
+        "input_tokens": 6228,
+        "output_tokens": 49,
+        "total_tokens": 6277,
+        "cost": 0.0025696000000000004,
+        "tools_sent": 70,
+        "tool_calls": 1,
+        "iterations": 2,
+        "use_semantic": false
+      },
+      {
+        "latency": 2.23543119430542,
+        "input_tokens": 3083,
+        "output_tokens": 77,
+        "total_tokens": 3160,
+        "cost": 0.0013564,
+        "tools_sent": 70,
+        "tool_calls": 0,
+        "iterations": 1,
+        "use_semantic": false
+      },
+      {
+        "latency": 2.774064064025879,
+        "input_tokens": 6240,
+        "output_tokens": 75,
+        "total_tokens": 6315,
+        "cost": 0.0026160000000000003,
+        "tools_sent": 70,
+        "tool_calls": 1,
+        "iterations": 2,
+        "use_semantic": false
+      },
+      {
+        "latency": 4.314601898193359,
+        "input_tokens": 9749,
+        "output_tokens": 176,
+        "total_tokens": 9925,
+        "cost": 0.0041812,
+        "tools_sent": 70,
+        "tool_calls": 3,
+        "iterations": 3,
+        "use_semantic": false
+      }
+    ],
+    "totals": {
+      "latency": 16.894658088684082,
+      "tokens": 31998,
+      "input_tokens": 31559,
+      "output_tokens": 439,
+      "cost": 0.013326000000000001,
+      "avg_tools": 70.0
+    }
+  },
+  "improvements": {
+    "token_reduction_percent": 90.97131070691918,
+    "cost_reduction_percent": 87.43809095002251,
+    "latency_improvement_percent": 5.781669472428207
+  }
+}

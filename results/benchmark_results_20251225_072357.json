@@ -1,0 +1,150 @@
+{
+  "timestamp": "2025-12-25T07:23:57.344704",
+  "model": "gpt-5.1",
+  "test_queries": [
+    "Deploy my api-service application version 2.0 to production environment",
+    "Send a slack message to #engineering channel about deployment complete",
+    "Clone repository from github, run tests, and build docker image",
+    "Create a backup of the production database with compression enabled",
+    "Create an issue for login bug, assign to user-123, and send email notification"
+  ],
+  "with_semantic": {
+    "results": [
+      {
+        "latency": 10.711564779281616,
+        "input_tokens": 40,
+        "output_tokens": 718,
+        "total_tokens": 758,
+        "cost": 0.00723,
+        "tools_sent": 0,
+        "tool_calls": 0,
+        "iterations": 1,
+        "use_semantic": true
+      },
+      {
+        "latency": 1.8874709606170654,
+        "input_tokens": 38,
+        "output_tokens": 89,
+        "total_tokens": 127,
+        "cost": 0.0009375000000000001,
+        "tools_sent": 0,
+        "tool_calls": 0,
+        "iterations": 1,
+        "use_semantic": true
+      },
+      {
+        "latency": 7.032681941986084,
+        "input_tokens": 39,
+        "output_tokens": 570,
+        "total_tokens": 609,
+        "cost": 0.00574875,
+        "tools_sent": 0,
+        "tool_calls": 0,
+        "iterations": 1,
+        "use_semantic": true
+      },
+      {
+        "latency": 11.717482805252075,
+        "input_tokens": 37,
+        "output_tokens": 673,
+        "total_tokens": 710,
+        "cost": 0.006776250000000001,
+        "tools_sent": 0,
+        "tool_calls": 0,
+        "iterations": 1,
+        "use_semantic": true
+      },
+      {
+        "latency": 14.546826124191284,
+        "input_tokens": 44,
+        "output_tokens": 946,
+        "total_tokens": 990,
+        "cost": 0.009515000000000001,
+        "tools_sent": 0,
+        "tool_calls": 0,
+        "iterations": 1,
+        "use_semantic": true
+      }
+    ],
+    "totals": {
+      "latency": 45.896026611328125,
+      "tokens": 3194,
+      "input_tokens": 198,
+      "output_tokens": 2996,
+      "cost": 0.030207500000000005,
+      "avg_tools": 0.0
+    }
+  },
+  "without_semantic": {
+    "results": [
+      {
+        "latency": 3.228455066680908,
+        "input_tokens": 6433,
+        "output_tokens": 140,
+        "total_tokens": 6573,
+        "cost": 0.009441250000000002,
+        "tools_sent": 70,
+        "tool_calls": 1,
+        "iterations": 2,
+        "use_semantic": false
+      },
+      {
+        "latency": 2.677764892578125,
+        "input_tokens": 6440,
+        "output_tokens": 86,
+        "total_tokens": 6526,
+        "cost": 0.00891,
+        "tools_sent": 70,
+        "tool_calls": 1,
+        "iterations": 2,
+        "use_semantic": false
+      },
+      {
+        "latency": 7.778896808624268,
+        "input_tokens": 6607,
+        "output_tokens": 533,
+        "total_tokens": 7140,
+        "cost": 0.01358875,
+        "tools_sent": 70,
+        "tool_calls": 3,
+        "iterations": 2,
+        "use_semantic": false
+      },
+      {
+        "latency": 2.6355929374694824,
+        "input_tokens": 6414,
+        "output_tokens": 111,
+        "total_tokens": 6525,
+        "cost": 0.0091275,
+        "tools_sent": 70,
+        "tool_calls": 1,
+        "iterations": 2,
+        "use_semantic": false
+      },
+      {
+        "latency": 8.893265962600708,
+        "input_tokens": 10325,
+        "output_tokens": 525,
+        "total_tokens": 10850,
+        "cost": 0.018156250000000002,
+        "tools_sent": 70,
+        "tool_calls": 5,
+        "iterations": 3,
+        "use_semantic": false
+      }
+    ],
+    "totals": {
+      "latency": 25.21397566795349,
+      "tokens": 37614,
+      "input_tokens": 36219,
+      "output_tokens": 1395,
+      "cost": 0.05922374999999999,
+      "avg_tools": 70.0
+    }
+  },
+  "improvements": {
+    "token_reduction_percent": 91.50848088477694,
+    "cost_reduction_percent": 48.99428016631839,
+    "latency_improvement_percent": -82.02613985092859
+  }
+}
